@@ -19,7 +19,6 @@ local function install_list()
         'lua',
         'markdown',
         'markdown_inline',
-        'mermaid',
         'python',
         'query',
         'rasi',
